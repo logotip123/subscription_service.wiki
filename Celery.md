@@ -1,0 +1,1 @@
+celery -A subscription_service worker -l info
